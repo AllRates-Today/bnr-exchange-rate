@@ -32,47 +32,47 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-08 by National Bank of Romania — 37 rates. Updated 2026-12-08.</summary>
+<summary>Table as text: published 2026-12-09 by National Bank of Romania — 37 rates. Updated 2026-12-09.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | RON | reference | 1.3418 |
+| AED | RON | reference | 1.3406 |
 | AUD | RON | reference | 3.2409 |
-| BRL | RON | reference | 0.8663 |
-| CAD | RON | reference | 3.4573 |
-| CHF | RON | reference | 5.7663 |
-| CNY | RON | reference | 0.7386 |
-| CZK | RON | reference | 0.2185 |
-| DKK | RON | reference | 0.7156 |
-| EGP | RON | reference | 0.0911 |
-| EUR | RON | reference | 5.3482 |
-| GBP | RON | reference | 6.4069 |
-| HKD | RON | reference | 0.6293 |
-| HUF | RON | reference | 0.014512 |
+| BRL | RON | reference | 0.8624 |
+| CAD | RON | reference | 3.4526 |
+| CHF | RON | reference | 5.7536 |
+| CNY | RON | reference | 0.7377 |
+| CZK | RON | reference | 0.2188 |
+| DKK | RON | reference | 0.7157 |
+| EGP | RON | reference | 0.091 |
+| EUR | RON | reference | 5.3494 |
+| GBP | RON | reference | 6.4126 |
+| HKD | RON | reference | 0.629 |
+| HUF | RON | reference | 0.01452 |
 | IDR | RON | reference | 0.000268 |
-| ILS | RON | reference | 1.5064 |
-| INR | RON | reference | 0.0533 |
-| ISK | RON | reference | 0.039038 |
-| JPY | RON | reference | 0.030692 |
-| KRW | RON | reference | 0.00373 |
-| MDL | RON | reference | 0.2659 |
-| MXN | RON | reference | 0.2479 |
-| MYR | RON | reference | 1.19 |
+| ILS | RON | reference | 1.4964 |
+| INR | RON | reference | 0.0532 |
+| ISK | RON | reference | 0.039104 |
+| JPY | RON | reference | 0.030528 |
+| KRW | RON | reference | 0.003726 |
+| MDL | RON | reference | 0.2655 |
+| MXN | RON | reference | 0.2483 |
+| MYR | RON | reference | 1.1911 |
 | NOK | RON | reference | 0.4989 |
-| NZD | RON | reference | 2.6625 |
-| PHP | RON | reference | 0.0768 |
-| PLN | RON | reference | 1.2036 |
+| NZD | RON | reference | 2.6669 |
+| PHP | RON | reference | 0.0767 |
+| PLN | RON | reference | 1.2032 |
 | RSD | RON | reference | 0.0455 |
-| RUB | RON | reference | 0.059 |
-| SEK | RON | reference | 0.4762 |
-| SGD | RON | reference | 3.8108 |
-| THB | RON | reference | 0.1456 |
-| TRY | RON | reference | 0.0965 |
-| UAH | RON | reference | 0.1093 |
-| USD | RON | reference | 4.9281 |
-| XAU | RON | reference | 18612.75 |
-| XDR | RON | reference | 6.5911 |
-| ZAR | RON | reference | 0.2834 |
+| RUB | RON | reference | 0.0596 |
+| SEK | RON | reference | 0.4755 |
+| SGD | RON | reference | 3.8054 |
+| THB | RON | reference | 0.1451 |
+| TRY | RON | reference | 0.0963 |
+| UAH | RON | reference | 0.1089 |
+| USD | RON | reference | 4.9235 |
+| XAU | RON | reference | 18629.203 |
+| XDR | RON | reference | 6.5862 |
+| ZAR | RON | reference | 0.2822 |
 
 </details>
 
